@@ -1,0 +1,6 @@
+{
+  "name": "Play Store",
+  "description": "An interactive Android phone simulator with lockscreen, status bar, Play Store, and fully functional virtual applets including Gemini AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
